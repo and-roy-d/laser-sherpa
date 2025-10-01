@@ -1,0 +1,49 @@
+============================================================
+FIT REPORT for Two_Gaussian
+Element: Al
+Report generated on: 2025-08-04 14:31:01
+============================================================
+
+--- Goodness of Fit (from C-stat best-fit values) ---
+Reduced Chi-Squared: 1.2117
+Degrees of Freedom: -8
+
+--- Final Best-Fit Parameters and 1-Sigma Confidence Intervals ---
+
+
+--- Least-Squares Estimation Details (for context) ---
+[[Fit Statistics]]
+    # fitting method   = leastsq
+    # function evals   = 11994
+    # data points      = 944
+    # variables        = 9
+    chi-square         = 1037.81568
+    reduced chi-square = 1.10996329
+    Akaike info crit   = 107.441460
+    Bayesian info crit = 151.092595
+[[Variables]]
+    mu_n0:        1383.31945 +/- 0.00915516 (0.00%) (init = 1383.336)
+    m1:           0.80088442 +/- 9.4108e-05 (0.01%) (init = 0.8007552)
+    m2:          -7.4765e-05 +/- 1.1204e-06 (1.50%) (init = -7.927853e-05)
+    sigma_core:   0.49836724 +/- 0.01731136 (3.47%) (init = 0.5176784)
+    f:            0.09129447 +/- 0.74454394 (815.54%) (init = 0.02703746)
+    w:            4.27126183 +/- 34.8195577 (815.21%) (init = 14.26551)
+    A0:           36.7847309 +/- 1.10289610 (3.00%) (init = 36.58232)
+    sigma_group:  73.2184188 +/- 6.79686102 (9.28%) (init = 66.03644)
+    ngroup:       447.614502 +/- 6.91849118 (1.55%) (init = 455.9099)
+[[Correlations]] (unreported correlations are < 0.100)
+    C(f, w)                = -0.9997
+    C(sigma_group, ngroup) = -0.9653
+    C(mu_n0, m2)           = +0.7332
+    C(sigma_core, A0)      = +0.5899
+    C(A0, ngroup)          = -0.5586
+    C(A0, sigma_group)     = +0.4745
+    C(w, sigma_group)      = +0.2221
+    C(f, sigma_group)      = -0.2219
+    C(w, ngroup)           = -0.2169
+    C(f, ngroup)           = +0.2167
+    C(f, A0)               = -0.1483
+    C(m1, m2)              = -0.1457
+    C(w, A0)               = +0.1320
+    C(m1, w)               = +0.1225
+    C(m1, f)               = -0.1221

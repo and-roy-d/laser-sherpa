@@ -1,0 +1,27 @@
+============================================================
+FIT REPORT for Single-Gaussian Model
+Element: Al
+Report generated on: 2025-08-06 10:50:38
+============================================================
+
+--- Goodness of Fit ---
+Reduced Fit Statistic (Cstat/dof): 1.1757
+Reduced Chi-Squared (χ²/ν, model variance): 1.8440
+
+--- Full Sherpa Fit Report ---
+datasets       = None
+itermethodname = none
+methodname     = levmar
+statname       = cstat
+succeeded      = True
+parnames       = ('Al_Single-Gaussian.mu_n0', 'Al_Single-Gaussian.m1', 'Al_Single-Gaussian.m2', 'Al_Single-Gaussian.sigma_core', 'Al_Single-Gaussian.A0', 'Al_Single-Gaussian.sigma_group')
+parvals        = (1383.1554003963035, 0.8007757600072565, -7.272589994655135e-05, 0.600079930496922, 42.78962412633227, 68.58377788708177)
+statval        = 1101.6160850256372
+istatval       = 3166.3186576441944
+dstatval       = 2064.7025726185575
+numpoints      = 943
+dof            = 937
+qval           = 0.00014987371642835232
+rstat          = 1.175684188928108
+message        = successful termination
+nfev           = 29

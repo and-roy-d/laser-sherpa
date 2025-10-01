@@ -1,0 +1,27 @@
+============================================================
+FIT REPORT for Two-Gaussian Model
+Element: Al
+Report generated on: 2025-09-04 17:21:37
+============================================================
+
+--- Goodness of Fit ---
+Reduced Fit Statistic (Cstat/dof): 1.6367
+Reduced Chi-Squared (χ²/ν, model variance): 2.6521
+
+--- Full Sherpa Fit Report ---
+datasets       = None
+itermethodname = none
+methodname     = levmar
+statname       = cstat
+succeeded      = True
+parnames       = ('Al_Two-Gaussian.mu_n0', 'Al_Two-Gaussian.m1', 'Al_Two-Gaussian.m2', 'Al_Two-Gaussian.sigma_core', 'Al_Two-Gaussian.f', 'Al_Two-Gaussian.w', 'Al_Two-Gaussian.A_445', 'Al_Two-Gaussian.A_446', 'Al_Two-Gaussian.A_447', 'Al_Two-Gaussian.A_448', 'Al_Two-Gaussian.A_449', 'Al_Two-Gaussian.A_450', 'Al_Two-Gaussian.A_451', 'Al_Two-Gaussian.A_452', 'Al_Two-Gaussian.A_453', 'Al_Two-Gaussian.A_454', 'Al_Two-Gaussian.A_455', 'Al_Two-Gaussian.A_456', 'Al_Two-Gaussian.A_457', 'Al_Two-Gaussian.A_458', 'Al_Two-Gaussian.A_459', 'Al_Two-Gaussian.A_460', 'Al_Two-Gaussian.A_461', 'Al_Two-Gaussian.A_462', 'Al_Two-Gaussian.A_463', 'Al_Two-Gaussian.A_464', 'Al_Two-Gaussian.A_465', 'Al_Two-Gaussian.A_466', 'Al_Two-Gaussian.A_467', 'Al_Two-Gaussian.A_468', 'Al_Two-Gaussian.A_469', 'Al_Two-Gaussian.A_470', 'Al_Two-Gaussian.A_471', 'Al_Two-Gaussian.A_472', 'Al_Two-Gaussian.A_473', 'Al_Two-Gaussian.A_474', 'Al_Two-Gaussian.A_475', 'Al_Two-Gaussian.A_476', 'Al_Two-Gaussian.A_477', 'Al_Two-Gaussian.A_478', 'Al_Two-Gaussian.A_479', 'Al_Two-Gaussian.A_480', 'Al_Two-Gaussian.A_481', 'Al_Two-Gaussian.A_482', 'Al_Two-Gaussian.A_483', 'Al_Two-Gaussian.A_484', 'Al_Two-Gaussian.A_485', 'Al_Two-Gaussian.A_486', 'Al_Two-Gaussian.A_487', 'Al_Two-Gaussian.A_488', 'Al_Two-Gaussian.A_489', 'Al_Two-Gaussian.A_490', 'Al_Two-Gaussian.A_491', 'Al_Two-Gaussian.A_492', 'Al_Two-Gaussian.A_493', 'Al_Two-Gaussian.A_494', 'Al_Two-Gaussian.A_495', 'Al_Two-Gaussian.A_496', 'Al_Two-Gaussian.A_497', 'Al_Two-Gaussian.A_498', 'Al_Two-Gaussian.A_499', 'Al_Two-Gaussian.A_500', 'Al_Two-Gaussian.A_501', 'Al_Two-Gaussian.A_502', 'Al_Two-Gaussian.A_503', 'Al_Two-Gaussian.A_504', 'Al_Two-Gaussian.A_505', 'Al_Two-Gaussian.A_506', 'Al_Two-Gaussian.A_507', 'Al_Two-Gaussian.A_508', 'Al_Two-Gaussian.A_509', 'Al_Two-Gaussian.A_510', 'Al_Two-Gaussian.A_511', 'Al_Two-Gaussian.A_512', 'Al_Two-Gaussian.A_513', 'Al_Two-Gaussian.A_514', 'Al_Two-Gaussian.A_515', 'Al_Two-Gaussian.A_516', 'Al_Two-Gaussian.A_517', 'Al_Two-Gaussian.A_518', 'Al_Two-Gaussian.A_519', 'Al_Two-Gaussian.A_520', 'Al_Two-Gaussian.A_521', 'Al_Two-Gaussian.A_522', 'Al_Two-Gaussian.A_523', 'Al_Two-Gaussian.A_524', 'Al_Two-Gaussian.A_525')
+parvals        = (1383.0350918430952, 0.8006569749165962, -6.296000000000001e-05, 0.5211175448420056, 0.10807765765930166, 4.337337183066147, 344.30278237660906, 15.319903314432938, 31.10622400164144, 32.838414032604284, 36.68486743776066, 38.55255791220823, 33.57718212623603, 28.356660743273657, 35.27356352348478, 35.51090580593902, 38.37813883461737, 32.73183143534852, 37.72271367530119, 34.54395503742669, 30.729052587754992, 33.81110042206812, 32.414359682238015, 33.52822697189177, 31.77366594992671, 35.58598197088232, 35.58309138936564, 34.914531076164025, 31.695629061313916, 33.849078135445275, 32.21572078896423, 36.82070330761004, 33.36290993068367, 31.543308046185512, 31.811501936514166, 38.66337914662813, 29.09710332078063, 34.620025672194444, 29.414148344220244, 29.238766452452953, 34.31744054043308, 34.09261474987501, 29.85037641958621, 27.134998019561028, 31.52167615971192, 31.47638139256255, 33.36447672866235, 26.983158674657478, 31.678286111004965, 31.523442684935333, 31.949729178315323, 27.567976947626107, 31.102643433534368, 28.2426938046804, 26.33528051582692, 27.13230320079974, 29.43316829369476, 25.125181306445484, 28.5879009993085, 29.663859468959615, 23.273319317847744, 27.88839364394451, 26.518890139580712, 25.97326282456855, 27.32946024379527, 26.567601088138954, 24.097945211204824, 29.077903982890387, 21.122709355195195, 28.520711045771147, 26.622251351045648, 21.12730636178678, 25.209109004935193, 20.772095805552436, 25.645903833093918, 24.1279088825847, 24.583631742570514, 19.732691015530836, 21.58048588359098, 22.06668810982923, 22.02138016895014, 22.12902670277088, 22.05871130391263, 21.65112242790218, 26.051542748000443, 1.3615174018929517, 2.2566861566349354)
+statval        = 1400.9951597008107
+istatval       = 120390.85213458807
+dstatval       = 118989.85697488727
+numpoints      = 943
+dof            = 856
+qval           = 5.117754009059616e-29
+rstat          = 1.6366765884355265
+message        = successful termination
+nfev           = 2731

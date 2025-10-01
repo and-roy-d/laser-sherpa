@@ -1,0 +1,27 @@
+============================================================
+FIT REPORT for Asymmetric-Tails Model
+Element: Al
+Report generated on: 2025-08-06 10:50:41
+============================================================
+
+--- Goodness of Fit ---
+Reduced Fit Statistic (Cstat/dof): 1.3371
+Reduced Chi-Squared (χ²/ν, model variance): 2.1035
+
+--- Full Sherpa Fit Report ---
+datasets       = None
+itermethodname = none
+methodname     = levmar
+statname       = cstat
+succeeded      = True
+parnames       = ('Al_Asymmetric-Tails.mu_n0', 'Al_Asymmetric-Tails.m1', 'Al_Asymmetric-Tails.m2', 'Al_Asymmetric-Tails.sigma_core', 'Al_Asymmetric-Tails.amp_left', 'Al_Asymmetric-Tails.amp_right', 'Al_Asymmetric-Tails.lam_left', 'Al_Asymmetric-Tails.lam_right', 'Al_Asymmetric-Tails.A0', 'Al_Asymmetric-Tails.sigma_group', 'Al_Asymmetric-Tails.delph_left', 'Al_Asymmetric-Tails.delph_right')
+parvals        = (1383.0909876977291, 0.80083875302808, -6.776140956265041e-05, 0.6187175557185882, 0.09728567229914452, 0.10285552668310793, 0.03688668692440609, 7.097596434993362, 51.835424858877964, 68.43458788290229, 1.0, 1.0)
+statval        = 1244.8599371441562
+istatval       = 3952.4793539534835
+dstatval       = 2707.619416809327
+numpoints      = 943
+dof            = 931
+qval           = 2.0293854198001257e-11
+rstat          = 1.337121307351403
+message        = successful termination
+nfev           = 61

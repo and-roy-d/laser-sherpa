@@ -1,0 +1,35 @@
+============================================================
+FIT REPORT for Two_Gaussian
+Element: O
+Report generated on: 2025-08-04 14:30:42
+============================================================
+
+--- Goodness of Fit (from C-stat best-fit values) ---
+Reduced Chi-Squared: 1.3057
+Degrees of Freedom: -8
+
+--- Final Best-Fit Parameters and 1-Sigma Confidence Intervals ---
+
+
+--- Least-Squares Estimation Details (for context) ---
+[[Fit Statistics]]
+    # fitting method   = leastsq
+    # function evals   = 51
+    # data points      = 1137
+    # variables        = 9
+    chi-square         = 1214.30138
+    reduced chi-square = 1.07650831
+    Akaike info crit   = 92.7869698
+    Bayesian info crit = 138.112306
+##  Warning: uncertainties could not be estimated:
+    mu_n0:        at initial value
+[[Variables]]
+    mu_n0:        535.005606 (init = 535.0068)
+    m1:           0.96720195 (init = 0.9671594)
+    m2:          -9.4616e-05 (init = -9.490554e-05)
+    sigma_core:   0.48898219 (init = 0.5304108)
+    f:            7.8955e-04 (init = 0.0009628542)
+    w:            1.3430e+09 (init = 20131.86)
+    A0:           17.2829244 (init = 17.95852)
+    sigma_group:  28.1392699 (init = 28.82548)
+    ngroup:       179.688552 (init = 179.3178)

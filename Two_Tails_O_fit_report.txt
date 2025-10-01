@@ -1,0 +1,39 @@
+============================================================
+FIT REPORT for Two_Tails
+Element: O
+Report generated on: 2025-08-01 15:04:09
+============================================================
+
+--- Goodness of Fit (from C-stat best-fit values) ---
+Reduced Chi-Squared: 1.3706
+Degrees of Freedom: -12
+
+--- Final Best-Fit Parameters and 1-Sigma Confidence Intervals ---
+
+
+--- Least-Squares Estimation Details (for context) ---
+[[Fit Statistics]]
+    # fitting method   = leastsq
+    # function evals   = 134
+    # data points      = 1137
+    # variables        = 13
+    chi-square         = 1208.30489
+    reduced chi-square = 1.07500435
+    Akaike info crit   = 95.1583031
+    Bayesian info crit = 160.628234
+##  Warning: uncertainties could not be estimated:
+[[Variables]]
+    mu_n0:        535.044958 (init = 535.0115)
+    m1:           0.96719162 (init = 0.9671588)
+    m2:          -9.4651e-05 (init = -9.49388e-05)
+    sigma_core:   0.47436283 (init = 0.5082248)
+    amp_left:     0.21525182 (init = 0.1205509)
+    amp_right:    1.7592e-07 (init = 0.1222082)
+    lam_left:     0.88004247 (init = 0.6911757)
+    lam_right:    1.17121327 (init = 0.4859141)
+    amp_core:     0.78474801 == '1 - amp_left - amp_right'
+    A0:           20.5405268 (init = 21.60724)
+    sigma_group:  30.0467743 (init = 37.07861)
+    ngroup:       179.416058 (init = 185.0353)
+    delph_left:   16.2200445 (init = 15.21074)
+    delph_right:  13.3000404 (init = 13.43031)

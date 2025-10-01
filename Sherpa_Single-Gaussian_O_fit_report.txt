@@ -1,0 +1,27 @@
+============================================================
+FIT REPORT for Single-Gaussian Model
+Element: O
+Report generated on: 2025-08-06 10:50:38
+============================================================
+
+--- Goodness of Fit ---
+Reduced Fit Statistic (Cstat/dof): 1.1162
+Reduced Chi-Squared (χ²/ν, model variance): 1.2548
+
+--- Full Sherpa Fit Report ---
+datasets       = None
+itermethodname = none
+methodname     = levmar
+statname       = cstat
+succeeded      = True
+parnames       = ('O_Single-Gaussian.mu_n0', 'O_Single-Gaussian.m1', 'O_Single-Gaussian.m2', 'O_Single-Gaussian.sigma_core', 'O_Single-Gaussian.A0', 'O_Single-Gaussian.sigma_group')
+parvals        = (534.8719036338659, 0.9671253690779965, -9.116302939167239e-05, 0.6006753260046315, 17.844491757987957, 31.289723828667654)
+statval        = 1262.4370407083047
+istatval       = 1813.9915621018272
+dstatval       = 551.5545213935225
+numpoints      = 1137
+dof            = 1131
+qval           = 0.0037128253706523355
+rstat          = 1.116213121758006
+message        = successful termination
+nfev           = 24
